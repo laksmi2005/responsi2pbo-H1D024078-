@@ -1,0 +1,22 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Jelaskan perbedaan antara fungsi (function) dan prosedur (procedure) dalam pemrograman berorientasi objek.
+2. Mengapa penting menggunakan konstanta (final variables) dalam suatu kelas? Apa keuntungannya?
+3. Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek dibuat? Berikan contoh.
+4. Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
+
+Jawaban:
+1. Function adalah method yang menghasilkan dan mengembalikan nilai dengan tipe data tertentu. Sedangkan procedure
+adalah method yang tidak mengembalikan nilai, biasanya menggunakan keyword void, dan hanya menjalankan proses atau aksi
+saja.
+2. Konstanta penting karena nilainya tetap dan tidak dapat diubah selama program berjalan, sehingga mencegah kesalahan
+akibat perubahan nilai yang tidak sengaja. Selain itu, konstanta membuat kode lebih jelas, aman, dan mudah dipelihara,
+karena satu nilai yang bersifat tetap tidak perlu ditulis berulang-ulang.
+3. Jika kita mencoba mengubah nilai variabel final, maka program akan error saat proses kompilasi, karena Java
+melindungi nilai konstanta agar tidak dimodifikasi.
+Contoh: final int MAX = 100;
+        MAX = 200; // Error: cannot assign a value to final variable
+4. Konstanta biasanya ditulis dengan public static final dan memakai huruf kapital.
+Contoh: public static final double PI = 3.14;
+

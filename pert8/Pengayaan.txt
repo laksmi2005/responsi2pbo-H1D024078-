@@ -1,0 +1,22 @@
+Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
+
+
+1. Apa tujuan utama adanya interface dalam pemrograman berorientasi objek, dan bagaimana interface membantu menciptakan kontrak perilaku?
+2. Mengapa interface dapat memiliki banyak implementasi, dan apa makna konseptual dari kemampuan tersebut dalam desain sistem?
+3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
+4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
+5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+Jawab :
+1. Interface dibuat untuk menentukan standar perilaku yang harus dimiliki sebuah class. Interface berfungsi sebagai
+kontrak yang menyatakan bahwa setiap class yang mengimplementasikannya wajib menyediakan implementasi method yang
+dideklarasikan di dalam interface.
+2. Interface bisa punya banyak implementasi karena setiap class boleh memberikan cara kerja yang berbeda untuk method
+yang sama. Konsepnya menunjukkan bahwa perilaku sama bisa diwujudkan dengan berbagai cara, sesuai kebutuhan sistem.
+3. extends berarti mewarisi sifat dan perilaku dari class atau interface lain, sedangkan implements berarti memenuhi
+kontrak dari interface dengan menyediakan implementasinya.
+Singkatnya: extends = pewarisan, implements = komitmen untuk menjalankan perilaku tertentu.
+4. Default method ditambahkan agar interface bisa menambah fitur baru tanpa merusak class lama yang sudah
+mengimplementasikannya. Jadi sistem tetap kompatibel dan tidak memaksa semua class untuk memperbarui kode secara langsung.
+5. Multiple interface memungkinkan class mengambil berbagai kemampuan tambahan tanpa harus mewarisi banyak struktur
+class, sehingga menghindari konflik pewarisan seperti diamond problem. Dengan begitu, desain tetap fleksibel tapi tidak rumit.
